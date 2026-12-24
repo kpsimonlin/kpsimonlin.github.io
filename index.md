@@ -11,4 +11,4 @@ I use a combination of bioinformatic analyses, computer simulations, and experim
 
 ## Curriculum vitae
 
-Please see my CV [here](https://github.com/kpsimonlin/CV).
+Please see my CV [here](https://github.com/kpsimonlin/CV) and [here](https://kpsimonlin.github.io/assets/files/Lin_curriculum_vitae_202611).
