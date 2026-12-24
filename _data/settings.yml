@@ -10,7 +10,7 @@ menu:
 - {name: 'About',   url: 'about'}
 - {name: 'Research', url: 'research'}
 - {name: 'Publications', url: 'publications'}
-- {name: 'CV', url: 'assets/files/Lin_curriculum_vitae_202611.pdf'}
+- {name: 'CV', url: 'assets/files/cv.pdf'}
 - {name: 'Gallery', url: 'gallery'}
 - {name: 'Contact', url: 'contact'}
 
