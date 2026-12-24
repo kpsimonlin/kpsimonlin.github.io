@@ -1,7 +1,8 @@
 <div class="menu">
   <nav class="menu-content">
     {% for item in site.data.settings.menu %}
-      <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a>
+      <!-- <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a> -->
+      <a href="{{ site.github.url }}/{{ item.url }}" {% if item.url contains '.pdf' %}target="_blank" rel="noopener noreferrer"{% endif %}>{{ item.name }}</a>
     {% endfor %}
   </nav>
   <nav class="social-icons">
