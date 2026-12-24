@@ -7,7 +7,7 @@ Some useful tips for managing the site (for me):
 - Add research interest post in /\_post folder
 - Add image in /assets/img folder
 - Tags are defined in /\_data/settings.yml
-- Upload CV to /assets/files and name it to cv.pdf
+- Upload CV to /assets/files and name it to CV_KLin.pdf
 - The content of tags besides "Research" can be accessed in /menu folder
 - The content of "Research" tag is in /research folder
 - Icons should be managed by modifying /\_sass/\_social-icons.scss, /assets/css/main.scss, /\_includes/social-icons.html and /\_data/settings.yml
