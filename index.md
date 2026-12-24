@@ -11,4 +11,4 @@ I use a combination of bioinformatic analyses, computer simulations, and experim
 
 ## Curriculum vitae
 
-Please see my CV [here](https://github.com/kpsimonlin/CV) and [here]({{ '/assets/files/Lin_curriculum_vitae_202611.pdf' | relative_url }}).
+Please see my CV <a href="{{ '/assets/files/Lin_curriculum_vitae_202611.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">here</a>.
